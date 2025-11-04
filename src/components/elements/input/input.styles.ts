@@ -40,12 +40,13 @@ export const InputTextElement = styled.input`
     font-size: 1.5rem;
     border: none;
     outline: none;
-    cursor: default;
     height: 52px;
     width: 100%;
     transition: all 0.3s ease-in-out;
     user-select: none;
     text-overflow: ellipsis;
+    background-color: transparent;
+    cursor: not-allowed;
 
     @media (min-width: 768px) {
         font-size: 2rem;
