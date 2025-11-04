@@ -16,7 +16,7 @@ export const InputText: FunctionComponent<InputTextProps> = ({
     return (
         <InputTextContainer>
             <InputTextWrapper>
-                <InputTextElement type="text" defaultValue={value} />
+                <InputTextElement type="text" defaultValue={value} disabled />
 
                 <ButtonsWrapper>
                     {copyButtonElementCompositions}
